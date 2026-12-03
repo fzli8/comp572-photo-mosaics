@@ -1,6 +1,6 @@
 # The Gallery, Rebuilt
 
-Five original artworks alongside the photomosaics generated for COMP 572. The JPEGs are display-size exports of the originals and precomputed mosaics. No source-tile collection is included.
+Five original artworks alongside the photomosaics generated for COMP 572. La Grande Jatte uses 104 columns; the other four mosaics use 52. The JPEGs are display-size exports of the originals and precomputed mosaics. No source-tile collection is included.
 
 | Artwork | Museum record and credit | Original | Photomosaic |
 |---|---|---|---|
